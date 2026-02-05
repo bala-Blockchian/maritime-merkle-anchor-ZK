@@ -1,0 +1,20 @@
+# Web Framework
+fastapi
+uvicorn
+python-multipart
+
+# Database
+sqlalchemy
+
+# Blockchain and Cryptography
+web3
+eth-hash[pycryptodome]
+
+# Frontend
+streamlit
+
+# Utilities
+requests
+pydantic
+pydantic-settings
+python-dotenv
